@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**oswalgabrielmartin-max/oswalgabrielmartin-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Oswal</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  AI Bachelor's student interested in artificial intelligence,
+  practical innovation and the intersection of technology,
+  science and creativity.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <i>Learning, experimenting and building with purpose.</i>
+</p>
+
+---
+
+## ✦ About me
+
+I'm currently pursuing a Bachelor's degree in Artificial Intelligence.
+
+I'm interested in exploring how technology can be
+used to understand, improve and solve real-world problems.
+
+My interests:
+
+- Artificial Intelligence & Machine Learning
+- Healthcare and medical applications of AI
+- Software development and problem-solving
+- Game development and interactive experiences
+- 3D art, digital environments and creative technology
+
+## ✦ Technologies & Tools
+
+- **Programming:** Python
+- **AI:** Artificial Intelligence & Machine Learning
+- **Development:** Git, GitHub, Roblox Studio
+- **3D & Creative:** Blender
+
+## ✦ Projects & Experiments
+
+A collection of projects, experiments and ideas
+developed throughout my learning journey.
+
+---
+
+<p align="center">
+  <i>Curiosity drives discovery.</i>
+</p>
